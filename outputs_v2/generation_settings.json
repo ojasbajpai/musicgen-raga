@@ -1,0 +1,13 @@
+{
+  "seed": 42,
+  "duration_seconds": 10.0,
+  "do_sample": true,
+  "guidance_scale": 3.0,
+  "top_k": 250,
+  "temperature": 1.0,
+  "batch_size": 8,
+  "use_fp16": true,
+  "raga_prompts_per_raga": 40,
+  "adapter_choice": "final",
+  "model_name": "facebook/musicgen-small"
+}

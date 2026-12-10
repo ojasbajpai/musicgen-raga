@@ -1,0 +1,27 @@
+{
+  "run_name": "dora_frac025",
+  "method": "dora",
+  "fraction": 0.25,
+  "n_train_clips": 232,
+  "train_minutes_of_audio": 38.666666666666664,
+  "total_steps": 300,
+  "epochs_seen": 20.689655172413794,
+  "best_val_loss": 4.456831262352761,
+  "best_step": 50,
+  "final_val_loss": 4.553388531288404,
+  "base_val_loss": 4.449876463815068,
+  "train_seconds": 1839.2602908611298,
+  "total_seconds": 1913.160264968872,
+  "peak_gpu_mem_gb": 2.723767808,
+  "trainable_params": 6488064,
+  "total_params": 593372738,
+  "trainable_pct": 1.0934213158946982,
+  "adapter_size_mb": 26.040656,
+  "versions": {
+    "torch": "2.14.1+cu130",
+    "transformers": "5.22.2",
+    "peft": "0.21.2",
+    "numpy": "2.4.6"
+  },
+  "finished_at": "2026-11-13 13:39:48"
+}
